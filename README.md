@@ -19,6 +19,7 @@ See more in [our docs](https://spaces.redhat.com/spaces/StackRox/pages/702155579
       - image: quay.io/rhacs-eng/release-operator-bundle@sha256:c82e8330c257e56eb43cb5fa7b0c842a7f7f0414e32e26a792ef36817cb5ca02
         version: 4.7.9
    ```
+   * FEEDBACK: the version must exist, so use `x.y.z-rc.N` here
    * Note that the image must be referenced by digest, not by tag.
    * Keep entries sorted by version.
    * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.  
@@ -41,6 +42,11 @@ Run
 make clean && make valid-catalogs
 ```
 Note: this will take a while.
+* FEEDBACK: ...and then will probably fail due to quay auth needed. If you have auth in env vars, do sth like:
+```
+$ printf '%s' "$QUAY_PASSWORD" | podman login --authfile ~/quay-rhacs-eng-auth.json --username "$QUAY_USERNAME" --password-stdin quay.io
+Login Succeeded!
+```
 
 If a new bundle was added then you should see that `catalog-template.yaml`, `catalog-bundle-object/rhacs-operator/catalog.json` and `catalog-csv-metadata/rhacs-operator/catalog.json` files are changed.
 
