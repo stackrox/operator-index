@@ -104,7 +104,7 @@ spec:
           - use
           - $(tasks.clone-repository.results.SOURCE_ARTIFACT)=/var/workdir/source
         - name: check-bundle-images-in-catalog-template
-          image: quay.io/konflux-ci/release-service-utils:latest@sha256:9db766526d3f463a994fb6323f5f6b32f5f4ccc83fa2194d3cbd34a2a01f5e74
+          image: quay.io/konflux-ci/release-service-utils:latest@sha256:1ce2457923e826e961f45b3baf1f060145f15f07d476065b4342068ab6e67430
           imagePullPolicy: IfNotPresent
           workingDir: /var/workdir/source
           script: |
