@@ -318,8 +318,8 @@ images:
     version: 4.11.6
   - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:60f96415252db7fe8e6e03e2468c72226df27a256711af2c38d637d7b97a63fc
     version: 4.11.7
-  - image: quay.io/rhacs-eng/release-operator-bundle@sha256:29b54b4aec09eb9a85075bbd18890263a4548545ba20b6bb7e2fda7844de2a3b
-    version: 4.11.8-rc.2
+  - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:ad645b83f419570815b5bb863374faea4291ad97b9bd2efdc1ac953a2ecb8eb1
+    version: 4.11.8
   - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b04647f803f04f7921a0ab2508bce7695fc3f7e57d9b190eed65eda2ab7ba537
     version: 5.0.0
   - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:e978da995e4fd478bbec3b0a759cdbecc5aade4c4c3210752b0ce03f1d5faa73
