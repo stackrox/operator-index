@@ -46,6 +46,9 @@ Note: this will take a while.
 ```
 $ printf '%s' "$QUAY_PASSWORD" | podman login --authfile ~/quay-rhacs-eng-auth.json --username "$QUAY_USERNAME" --password-stdin quay.io
 Login Succeeded!
+
+$ make clean
+$ REGISTRY_AUTH_FILE="~/quay-rhacs-eng-auth.json" make valid-catalogs
 ```
 
 If a new bundle was added then you should see that `catalog-template.yaml`, `catalog-bundle-object/rhacs-operator/catalog.json` and `catalog-csv-metadata/rhacs-operator/catalog.json` files are changed.
