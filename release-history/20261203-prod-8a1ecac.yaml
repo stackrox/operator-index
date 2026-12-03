@@ -1,0 +1,500 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-12-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-12
+    appstudio.openshift.io/component: operator-index-ocp-v4-12
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-12-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-12
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:50ae87717d8a7acde5dadb88a0a4fde5213c1144663520a027f28250671d8a9d
+      name: operator-index-ocp-v4-12
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-12-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-12
+  snapshot: acs-operator-index-ocp-v4-12-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-14-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-14
+    appstudio.openshift.io/component: operator-index-ocp-v4-14
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-14-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-14
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:bc683c33587676866a0cbb41722f7bea80716dc0d2a9ea5d3e02696fdcbf4b04
+      name: operator-index-ocp-v4-14
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-14-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-14
+  snapshot: acs-operator-index-ocp-v4-14-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-16-20261203-162132-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-16
+    appstudio.openshift.io/component: operator-index-ocp-v4-16
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-16-20261203-162132-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-16
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:c143c9b4f3b257e8f8e998c8448225ee1ba1756d76dafe17d4b518e28bd9d677
+      name: operator-index-ocp-v4-16
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-16-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-16
+  snapshot: acs-operator-index-ocp-v4-16-20261203-162132-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-17-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-17
+    appstudio.openshift.io/component: operator-index-ocp-v4-17
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-17-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-17
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:738838b2730e40d9e406d3c510da68f955d798cb432395252ca789af4939fe45
+      name: operator-index-ocp-v4-17
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-17-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-17
+  snapshot: acs-operator-index-ocp-v4-17-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-18-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-18
+    appstudio.openshift.io/component: operator-index-ocp-v4-18
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-18-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-18
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:c373e574fee3ab624a6300e7cab5cf27a01da15d0a520bc4645582e45ee8b84c
+      name: operator-index-ocp-v4-18
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-18-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-18
+  snapshot: acs-operator-index-ocp-v4-18-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-19-20261203-162130-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-19
+    appstudio.openshift.io/component: operator-index-ocp-v4-19
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-19-20261203-162130-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-19
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:432223a93b7b0ce8011e0ad34ea81a4b577e039924ac51f687a6aff2bb86fc48
+      name: operator-index-ocp-v4-19
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-19-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-19
+  snapshot: acs-operator-index-ocp-v4-19-20261203-162130-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-20-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-20
+    appstudio.openshift.io/component: operator-index-ocp-v4-20
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-20-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-20
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:fb9657b9ccaf2b6f05a5e73b7e55508d26e9cb40198bc1f04bba9349ca6df3a9
+      name: operator-index-ocp-v4-20
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-20-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-20
+  snapshot: acs-operator-index-ocp-v4-20-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-21-20261203-162131-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-21
+    appstudio.openshift.io/component: operator-index-ocp-v4-21
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-21-20261203-162131-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-21
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:b0dd29afb070a67680ee45f028ad4f67bdf05e35c845f63f6f3bb00cca88c3d2
+      name: operator-index-ocp-v4-21
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-21-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-21
+  snapshot: acs-operator-index-ocp-v4-21-20261203-162131-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-22-20261203-162130-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-22
+    appstudio.openshift.io/component: operator-index-ocp-v4-22
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v4-22-20261203-162130-20261203-prod-8a1e
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-22
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:b11b3b0595220f19a78d8dcd07aacacf825ba1f77b6a09d083ebccad5b7f7d22
+      name: operator-index-ocp-v4-22
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-22-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-22
+  snapshot: acs-operator-index-ocp-v4-22-20261203-162130-20261203-prod-8a1e
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "511"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vikin91
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 5.0.1 version (#511)
+
+      The production image was manually taken from
+      https://gitlab.cee.redhat.com/releng/advisories/-/raw/main/data/advisories/rh-acs-tenant/2026/107740/advisory.yaml
+      due to changed API detail between relacs and gitlab.
+
+      ---------
+
+      Co-authored-by: Van J. Wilson <vwilson@redhat.com>
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v5-0-20261203-162132-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v5-0
+    appstudio.openshift.io/component: operator-index-ocp-v5-0
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+  name: acs-operator-index-ocp-v5-0-20261203-162132-20261203-prod-8a1ec
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v5-0
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:e7f8cbd07abbd1f92f13a104d4fea0b18cf470ca5fbd76a2190dd2759672da1c
+      name: operator-index-ocp-v5-0
+      source:
+        git:
+          context: ./
+          revision: 8a1ecaca93d9d45f545c121977c6eacb3bd5a17d
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v5-0-20261203-prod-8a1ecac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v5-0
+  snapshot: acs-operator-index-ocp-v5-0-20261203-162132-20261203-prod-8a1ec
