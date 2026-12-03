@@ -3265,9 +3265,9 @@ entries:
   - name: rhacs-operator.v5.0.0
     replaces: rhacs-operator.v4.11.7
     skipRange: ">= 4.11.0 < 5.0.0"
-  - name: rhacs-operator.v5.0.1-rc.4
+  - name: rhacs-operator.v5.0.1
     replaces: rhacs-operator.v5.0.0
-    skipRange: ">= 4.11.0 < 5.0.1-rc.4"
+    skipRange: ">= 4.11.0 < 5.0.1"
 - schema: olm.channel
   name: stable
   package: rhacs-operator
@@ -3610,9 +3610,9 @@ entries:
   - name: rhacs-operator.v5.0.0
     replaces: rhacs-operator.v4.11.7
     skipRange: ">= 4.11.0 < 5.0.0"
-  - name: rhacs-operator.v5.0.1-rc.4
+  - name: rhacs-operator.v5.0.1
     replaces: rhacs-operator.v5.0.0
-    skipRange: ">= 4.11.0 < 5.0.1-rc.4"
+    skipRange: ">= 4.11.0 < 5.0.1"
 - schema: olm.deprecations
   package: rhacs-operator
   entries:
@@ -4583,4 +4583,4 @@ entries:
 - schema: olm.bundle
   image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b04647f803f04f7921a0ab2508bce7695fc3f7e57d9b190eed65eda2ab7ba537
 - schema: olm.bundle
-  image: quay.io/rhacs-eng/release-operator-bundle@sha256:2a6d30f32790242ea14927148651a0f56eeea129c9122479e1ad252e88facc71
+  image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:e978da995e4fd478bbec3b0a759cdbecc5aade4c4c3210752b0ce03f1d5faa73
