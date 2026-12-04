@@ -1,0 +1,440 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-12-20261203-220906-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-12
+    appstudio.openshift.io/component: operator-index-ocp-v4-12
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-12-20261203-220906-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-12
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:cc351ea69696e6a39d42619ecf409d1501181e4100671a388a83ffaef4647b67
+      name: operator-index-ocp-v4-12
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-12-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-12
+  snapshot: acs-operator-index-ocp-v4-12-20261203-220906-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-14-20261203-220907-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-14
+    appstudio.openshift.io/component: operator-index-ocp-v4-14
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-14-20261203-220907-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-14
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:07b816fba63768283fc5869731f089f41e2e35e34a4b888032a27645ecafa22d
+      name: operator-index-ocp-v4-14
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-14-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-14
+  snapshot: acs-operator-index-ocp-v4-14-20261203-220907-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-16-20261203-220905-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-16
+    appstudio.openshift.io/component: operator-index-ocp-v4-16
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-16-20261203-220905-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-16
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:364cb35ab3b565a881f9bd3f154413f85ffc0390ca340e4bc1b65b4a8043a348
+      name: operator-index-ocp-v4-16
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-16-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-16
+  snapshot: acs-operator-index-ocp-v4-16-20261203-220905-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-17-20261203-220907-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-17
+    appstudio.openshift.io/component: operator-index-ocp-v4-17
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-17-20261203-220907-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-17
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:8ff6dfe51ba22b89b39a2a5d3e36984f8b36339e283fb7488f6de099bb28ce56
+      name: operator-index-ocp-v4-17
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-17-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-17
+  snapshot: acs-operator-index-ocp-v4-17-20261203-220907-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-18-20261203-220906-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-18
+    appstudio.openshift.io/component: operator-index-ocp-v4-18
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-18-20261203-220906-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-18
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:7926e6c97062598c15c749a014fb3cae5204d287c7c1c927fc94fbdf3b72e901
+      name: operator-index-ocp-v4-18
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-18-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-18
+  snapshot: acs-operator-index-ocp-v4-18-20261203-220906-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-19-20261203-220908-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-19
+    appstudio.openshift.io/component: operator-index-ocp-v4-19
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-19-20261203-220908-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-19
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:003389788a572272e4b92f51b725345d715690f2016f207fb5c51b2fc6441982
+      name: operator-index-ocp-v4-19
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-19-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-19
+  snapshot: acs-operator-index-ocp-v4-19-20261203-220908-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-20-20261203-220907-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-20
+    appstudio.openshift.io/component: operator-index-ocp-v4-20
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-20-20261203-220907-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-20
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:f8e01dbab819612bd2d67e1abd58ee9fd1f576e7e513c9472f36efd4695c7e04
+      name: operator-index-ocp-v4-20
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-20-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-20
+  snapshot: acs-operator-index-ocp-v4-20-20261203-220907-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-21-20261203-220907-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-21
+    appstudio.openshift.io/component: operator-index-ocp-v4-21
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-21-20261203-220907-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-21
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:98a57bd75132a13e2bc67c1cee0f5638194701c47bec178a9a490c9fdfb8e32c
+      name: operator-index-ocp-v4-21
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-21-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-21
+  snapshot: acs-operator-index-ocp-v4-21-20261203-220907-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-22-20261203-220907-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-22
+    appstudio.openshift.io/component: operator-index-ocp-v4-22
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v4-22-20261203-220907-20261203-prod-bc04
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-22
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:30dbef5aff0983defb1da32aecc4645952433ec142573d5167f99b046d765db2
+      name: operator-index-ocp-v4-22
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-22-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-22
+  snapshot: acs-operator-index-ocp-v4-22-20261203-220907-20261203-prod-bc04
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "515"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: vjwilson
+    pac.test.appstudio.openshift.io/sha-title: |-
+      Add 4.11.8 version (#515)
+
+      Final state
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/bc04cfb851c22c51977068fcde99b3e6dcf22a92
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v5-0-20261203-220908-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v5-0
+    appstudio.openshift.io/component: operator-index-ocp-v5-0
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+  name: acs-operator-index-ocp-v5-0-20261203-220908-20261203-prod-bc04c
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v5-0
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:bf2076649acea0bafdfb757fb8121f8e012dbb5eee1e585cd3713b611b11a315
+      name: operator-index-ocp-v5-0
+      source:
+        git:
+          context: ./
+          revision: bc04cfb851c22c51977068fcde99b3e6dcf22a92
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v5-0-20261203-prod-bc04cfb
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v5-0
+  snapshot: acs-operator-index-ocp-v5-0-20261203-220908-20261203-prod-bc04c
