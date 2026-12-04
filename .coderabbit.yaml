@@ -3,7 +3,7 @@
 version: 2
 reviews:
   path_filters:
-    - "!release-history/**"
+    - "!release-history/20*.yaml"
     - '!bundles.yaml'
     - '!catalog-template.yaml'
     - '!catalog-bundle-object/rhacs-operator/catalog.json'
