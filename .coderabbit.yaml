@@ -1,0 +1,10 @@
+# CodeRabbit configuration
+# https://docs.coderabbit.ai/reference/configuration
+version: 2
+reviews:
+  path_filters:
+    - "!release-history/**"
+    - '!bundles.yaml'
+    - '!catalog-template.yaml'
+    - '!catalog-bundle-object/rhacs-operator/catalog.json'
+    - '!catalog-csv-metadata/rhacs-operator/catalog.json'
