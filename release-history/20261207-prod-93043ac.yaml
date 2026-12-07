@@ -1,0 +1,410 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-12-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-12
+    appstudio.openshift.io/component: operator-index-ocp-v4-12
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-12-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-12
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:2f18df3b51d9250292c2ebf96f92b0cc8010e2303c22c1bcc8b565d5dbf8fa07
+      name: operator-index-ocp-v4-12
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-12-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-12
+  snapshot: acs-operator-index-ocp-v4-12-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-14-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-14
+    appstudio.openshift.io/component: operator-index-ocp-v4-14
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-14-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-14
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:fa95c153216d23a643d62dd523e6e0b806c76a6511584ec2490e455177a845ca
+      name: operator-index-ocp-v4-14
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-14-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-14
+  snapshot: acs-operator-index-ocp-v4-14-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-16-20261207-091418-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-16
+    appstudio.openshift.io/component: operator-index-ocp-v4-16
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-16-20261207-091418-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-16
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:cd9e0f13027c6725cd8226996baffacfa753e89227cd762f9219af2b1e54876f
+      name: operator-index-ocp-v4-16
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-16-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-16
+  snapshot: acs-operator-index-ocp-v4-16-20261207-091418-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-17-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-17
+    appstudio.openshift.io/component: operator-index-ocp-v4-17
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-17-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-17
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:aa069b1034e62ef0d2bd13ad4dba1cd36db636653ad3a1cd1ef2a4efc2c41e9e
+      name: operator-index-ocp-v4-17
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-17-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-17
+  snapshot: acs-operator-index-ocp-v4-17-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-18-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-18
+    appstudio.openshift.io/component: operator-index-ocp-v4-18
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-18-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-18
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:0518e456dc3e6e0aa50dc38d1dc624763dc77c8b5f597a181eb31d11f01d32cb
+      name: operator-index-ocp-v4-18
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-18-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-18
+  snapshot: acs-operator-index-ocp-v4-18-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-19-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-19
+    appstudio.openshift.io/component: operator-index-ocp-v4-19
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-19-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-19
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:490b56234db6f3582f575ad134cc7343f0304e2901bf9a2e38fbea9fff7bb334
+      name: operator-index-ocp-v4-19
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-19-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-19
+  snapshot: acs-operator-index-ocp-v4-19-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-20-20261207-091418-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-20
+    appstudio.openshift.io/component: operator-index-ocp-v4-20
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-20-20261207-091418-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-20
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:689dd58b3470a1066ad7213f97794a9901cbcf05e1e9d08b6cc3a07c0abe79c4
+      name: operator-index-ocp-v4-20
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-20-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-20
+  snapshot: acs-operator-index-ocp-v4-20-20261207-091418-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-21-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-21
+    appstudio.openshift.io/component: operator-index-ocp-v4-21
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-21-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-21
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:91bab0abe29509f88e1c7970d4fb94e75f62088eaecf4757cc5f8ce6515f8934
+      name: operator-index-ocp-v4-21
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-21-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-21
+  snapshot: acs-operator-index-ocp-v4-21-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v4-22-20261207-091419-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v4-22
+    appstudio.openshift.io/component: operator-index-ocp-v4-22
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v4-22-20261207-091419-20261207-prod-9304
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v4-22
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:90841f998697c9f23882ab80ed1534eb70d643d65c95c1bf207e46d656ebb268
+      name: operator-index-ocp-v4-22
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v4-22-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v4-22
+  snapshot: acs-operator-index-ocp-v4-22-20261207-091419-20261207-prod-9304
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Snapshot
+metadata:
+  annotations:
+    build.appstudio.redhat.com/pull_request_number: "522"
+    build.appstudio.redhat.com/target_branch: master
+    pac.test.appstudio.openshift.io/branch: master
+    pac.test.appstudio.openshift.io/sender: red-hat-konflux[bot]
+    pac.test.appstudio.openshift.io/sha-title: "chore(deps): update quay.io/konflux-ci/release-service-utils:latest docker digest to 77950b6 (#522)\n\nThis PR contains the following updates:\n\n| Package | Type | Update | Change |\n|---|---|---|---|\n| quay.io/konflux-ci/release-service-utils | tekton-step-image | digest\n| `913b1cf` → `675f38b` |\n\n---\n\n### Configuration\n\n\U0001F4C5 **Schedule**: (in timezone Etc/UTC)\n\n- Branch creation\n  - Between 12:00 AM and 07:59 AM (`* 0-7 * * *`)\n- Automerge\n  - At any time (no schedule defined)\n\n\U0001F6A6 **Automerge**: Enabled.\n\n♻ **Rebasing**: Whenever PR is behind base branch, or you tick the\nrebase/retry checkbox.\n\n\U0001F515 **Ignore**: Close this PR and you won't be reminded about this update\nagain.\n\n---\n\n- [ ] <!-- rebase-check -->If you want to rebase/retry this PR, check\nthis box\n\n---\n\nTo execute skipped test pipelines write comment `/ok-to-test`.\n\n---\n### Documentation\n\nFind out how to configure dependency updates in [MintMaker\ndocumentation](https://konflux-ci.dev/docs/mintmaker/user/) or see all\navailable configuration options in [Renovate\ndocumentation](https://docs.renovatebot.com/configuration-options/).\n\n<!--renovate-debug:eyJjcmVhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ1cGRhdGVkSW5WZXIiOiI0NC4yMDkuMC1ycG0iLCJ0YXJnZXRCcmFuY2giOiJtYXN0ZXIiLCJsYWJlbHMiOltdfQ==-->\n\nSigned-off-by: red-hat-konflux <126015336+red-hat-konflux[bot]@users.noreply.github.com>\nCo-authored-by: red-hat-konflux[bot] <126015336+red-hat-konflux[bot]@users.noreply.github.com>"
+    pac.test.appstudio.openshift.io/sha-url: https://github.com/stackrox/operator-index/commit/93043ac7567aabc205aa7457b2d9a1afe7170cc4
+    pac.test.appstudio.openshift.io/source-branch: refs/heads/master
+    acs.redhat.com/original-snapshot-name: acs-operator-index-ocp-v5-0-20261207-091418-000
+  labels:
+    appstudio.openshift.io/application: acs-operator-index-ocp-v5-0
+    appstudio.openshift.io/component: operator-index-ocp-v5-0
+    pac.test.appstudio.openshift.io/event-type: push
+    pac.test.appstudio.openshift.io/sha: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+  name: acs-operator-index-ocp-v5-0-20261207-091418-20261207-prod-93043
+  namespace: rh-acs-tenant
+spec:
+  application: acs-operator-index-ocp-v5-0
+  artifacts: {}
+  components:
+    - containerImage: quay.io/rhacs-eng/stackrox-operator-index@sha256:a28780a1db73610aa889727e4934780e6b37235a4c82f927fbeef50efdf2a018
+      name: operator-index-ocp-v5-0
+      source:
+        git:
+          context: ./
+          revision: 93043ac7567aabc205aa7457b2d9a1afe7170cc4
+          url: https://github.com/stackrox/operator-index
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  name: acs-operator-index-ocp-v5-0-20261207-prod-93043ac
+  namespace: rh-acs-tenant
+spec:
+  releasePlan: acs-operator-index-prod-ocp-v5-0
+  snapshot: acs-operator-index-ocp-v5-0-20261207-091418-20261207-prod-93043
