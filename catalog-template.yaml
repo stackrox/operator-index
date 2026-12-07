@@ -2584,9 +2584,9 @@ entries:
   - name: rhacs-operator.v4.10.11
     replaces: rhacs-operator.v4.10.10
     skipRange: ">= 4.9.0 < 4.10.11"
-  - name: rhacs-operator.v4.10.12-rc.4
+  - name: rhacs-operator.v4.10.12
     replaces: rhacs-operator.v4.10.11
-    skipRange: ">= 4.9.0 < 4.10.12-rc.4"
+    skipRange: ">= 4.9.0 < 4.10.12"
 - schema: olm.channel
   name: rhacs-4.11
   package: rhacs-operator
@@ -2902,11 +2902,11 @@ entries:
   - name: rhacs-operator.v4.10.11
     replaces: rhacs-operator.v4.10.10
     skipRange: ">= 4.9.0 < 4.10.11"
-  - name: rhacs-operator.v4.10.12-rc.4
+  - name: rhacs-operator.v4.10.12
     replaces: rhacs-operator.v4.10.11
-    skipRange: ">= 4.9.0 < 4.10.12-rc.4"
+    skipRange: ">= 4.9.0 < 4.10.12"
   - name: rhacs-operator.v4.11.0
-    replaces: rhacs-operator.v4.10.12-rc.4
+    replaces: rhacs-operator.v4.10.12
     skipRange: ">= 4.10.0 < 4.11.0"
   - name: rhacs-operator.v4.11.1
     replaces: rhacs-operator.v4.11.0
@@ -3247,11 +3247,11 @@ entries:
   - name: rhacs-operator.v4.10.11
     replaces: rhacs-operator.v4.10.10
     skipRange: ">= 4.9.0 < 4.10.11"
-  - name: rhacs-operator.v4.10.12-rc.4
+  - name: rhacs-operator.v4.10.12
     replaces: rhacs-operator.v4.10.11
-    skipRange: ">= 4.9.0 < 4.10.12-rc.4"
+    skipRange: ">= 4.9.0 < 4.10.12"
   - name: rhacs-operator.v4.11.0
-    replaces: rhacs-operator.v4.10.12-rc.4
+    replaces: rhacs-operator.v4.10.12
     skipRange: ">= 4.10.0 < 4.11.0"
   - name: rhacs-operator.v4.11.1
     replaces: rhacs-operator.v4.11.0
@@ -3598,11 +3598,11 @@ entries:
   - name: rhacs-operator.v4.10.11
     replaces: rhacs-operator.v4.10.10
     skipRange: ">= 4.9.0 < 4.10.11"
-  - name: rhacs-operator.v4.10.12-rc.4
+  - name: rhacs-operator.v4.10.12
     replaces: rhacs-operator.v4.10.11
-    skipRange: ">= 4.9.0 < 4.10.12-rc.4"
+    skipRange: ">= 4.9.0 < 4.10.12"
   - name: rhacs-operator.v4.11.0
-    replaces: rhacs-operator.v4.10.12-rc.4
+    replaces: rhacs-operator.v4.10.12
     skipRange: ">= 4.10.0 < 4.11.0"
   - name: rhacs-operator.v4.11.1
     replaces: rhacs-operator.v4.11.0
@@ -4586,7 +4586,7 @@ entries:
 - schema: olm.bundle
   image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:f16df060a95b53ab421c709db9714e07dbf4a22888ff405bb72984906313adf3
 - schema: olm.bundle
-  image: quay.io/rhacs-eng/release-operator-bundle@sha256:0ca525408088a66d90682ed05f4281e1838be8d9e043587e66124490ca7f88b9
+  image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:a4a8be5d7195ae56fc904adf3ca29706136993a7e2e5c86bd567df80bbc06fbe
 - schema: olm.bundle
   image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:09da338721670816180c98f7c24f2fae79971487b82bcfeca750d49b369ca0a6
 - schema: olm.bundle

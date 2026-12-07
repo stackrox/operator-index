@@ -2128,9 +2128,9 @@
             "skipRange": ">= 4.9.0 < 4.10.11"
         },
         {
-            "name": "rhacs-operator.v4.10.12-rc.4",
+            "name": "rhacs-operator.v4.10.12",
             "replaces": "rhacs-operator.v4.10.11",
-            "skipRange": ">= 4.9.0 < 4.10.12-rc.4"
+            "skipRange": ">= 4.9.0 < 4.10.12"
         }
     ]
 }
@@ -2659,13 +2659,13 @@
             "skipRange": ">= 4.9.0 < 4.10.11"
         },
         {
-            "name": "rhacs-operator.v4.10.12-rc.4",
+            "name": "rhacs-operator.v4.10.12",
             "replaces": "rhacs-operator.v4.10.11",
-            "skipRange": ">= 4.9.0 < 4.10.12-rc.4"
+            "skipRange": ">= 4.9.0 < 4.10.12"
         },
         {
             "name": "rhacs-operator.v4.11.0",
-            "replaces": "rhacs-operator.v4.10.12-rc.4",
+            "replaces": "rhacs-operator.v4.10.12",
             "skipRange": ">= 4.10.0 < 4.11.0"
         },
         {
@@ -5428,13 +5428,13 @@
             "skipRange": ">= 4.9.0 < 4.10.11"
         },
         {
-            "name": "rhacs-operator.v4.10.12-rc.4",
+            "name": "rhacs-operator.v4.10.12",
             "replaces": "rhacs-operator.v4.10.11",
-            "skipRange": ">= 4.9.0 < 4.10.12-rc.4"
+            "skipRange": ">= 4.9.0 < 4.10.12"
         },
         {
             "name": "rhacs-operator.v4.11.0",
-            "replaces": "rhacs-operator.v4.10.12-rc.4",
+            "replaces": "rhacs-operator.v4.10.12",
             "skipRange": ">= 4.10.0 < 4.11.0"
         },
         {
@@ -6014,13 +6014,13 @@
             "skipRange": ">= 4.9.0 < 4.10.11"
         },
         {
-            "name": "rhacs-operator.v4.10.12-rc.4",
+            "name": "rhacs-operator.v4.10.12",
             "replaces": "rhacs-operator.v4.10.11",
-            "skipRange": ">= 4.9.0 < 4.10.12-rc.4"
+            "skipRange": ">= 4.9.0 < 4.10.12"
         },
         {
             "name": "rhacs-operator.v4.11.0",
-            "replaces": "rhacs-operator.v4.10.12-rc.4",
+            "replaces": "rhacs-operator.v4.10.12",
             "skipRange": ">= 4.10.0 < 4.11.0"
         },
         {
@@ -69820,9 +69820,9 @@
 }
 {
     "schema": "olm.bundle",
-    "name": "rhacs-operator.v4.10.12-rc.4",
+    "name": "rhacs-operator.v4.10.12",
     "package": "rhacs-operator",
-    "image": "quay.io/rhacs-eng/release-operator-bundle@sha256:0ca525408088a66d90682ed05f4281e1838be8d9e043587e66124490ca7f88b9",
+    "image": "registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:a4a8be5d7195ae56fc904adf3ca29706136993a7e2e5c86bd567df80bbc06fbe",
     "properties": [
         {
             "type": "olm.gvk",
@@ -69852,7 +69852,7 @@
             "type": "olm.package",
             "value": {
                 "packageName": "rhacs-operator",
-                "version": "4.10.12-rc.4"
+                "version": "4.10.12"
             }
         },
         {
@@ -69863,8 +69863,8 @@
                     "capabilities": "Seamless Upgrades",
                     "categories": "Security",
                     "console.openshift.io/plugins": "[\"advanced-cluster-security\"]",
-                    "containerImage": "registry.redhat.io/advanced-cluster-security/rhacs-rhel8-operator@sha256:956d4bce4ad043bc289c110fcb1d752d91b8e3cfe2c7e76805fec9677a15b4a6",
-                    "createdAt": "2026-12-04T03:15:07.733279+00:00",
+                    "containerImage": "registry.redhat.io/advanced-cluster-security/rhacs-rhel8-operator@sha256:8645e44dd83d656626da3420f3d881a4af5c30fa7192a89afecfd436d27aa643",
+                    "createdAt": "2026-12-04T15:46:01.004483+00:00",
                     "description": "Red Hat Advanced Cluster Security (RHACS) operator provisions the services necessary to secure each of your OpenShift and Kubernetes clusters.",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
@@ -69876,7 +69876,7 @@
                     "features.operators.openshift.io/token-auth-aws": "false",
                     "features.operators.openshift.io/token-auth-azure": "false",
                     "features.operators.openshift.io/token-auth-gcp": "false",
-                    "olm.skipRange": ">= 4.9.0 < 4.10.12-rc.4",
+                    "olm.skipRange": ">= 4.9.0 < 4.10.12",
                     "operatorframework.io/suggested-namespace": "rhacs-operator",
                     "operators.openshift.io/infrastructure-features": "[\"disconnected\", \"proxy-aware\"]",
                     "operators.openshift.io/valid-subscription": "[\"OpenShift Platform Plus\", \"Red Hat Advanced Cluster Security\"]",
@@ -71765,12 +71765,8 @@
     ],
     "relatedImages": [
         {
-            "name": "",
-            "image": "quay.io/rhacs-eng/release-operator-bundle@sha256:0ca525408088a66d90682ed05f4281e1838be8d9e043587e66124490ca7f88b9"
-        },
-        {
             "name": "central_db",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-central-db-rhel8@sha256:24798c81b4e6fd600e123fdb3e32995bd0e1a0fe7aeeb1fbe9cf4227da1ec690"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-central-db-rhel8@sha256:a10df16b475e3dceb46d22a89eabd5fd460aafa25e88411689f5d06a8444861e"
         },
         {
             "name": "collector",
@@ -71782,15 +71778,19 @@
         },
         {
             "name": "main",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-main-rhel8@sha256:caedec83cc5a5f0db3732cd7f6e99d850db24050448ea7515dd7449161f9763f"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-main-rhel8@sha256:13368fa2e6841cf2ce79455f7846f9a1e1968c8c57d7de1ccf439302d7e5826f"
+        },
+        {
+            "name": "",
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:a4a8be5d7195ae56fc904adf3ca29706136993a7e2e5c86bd567df80bbc06fbe"
         },
         {
             "name": "manager",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-rhel8-operator@sha256:956d4bce4ad043bc289c110fcb1d752d91b8e3cfe2c7e76805fec9677a15b4a6"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-rhel8-operator@sha256:8645e44dd83d656626da3420f3d881a4af5c30fa7192a89afecfd436d27aa643"
         },
         {
             "name": "roxctl",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-roxctl-rhel8@sha256:d5ec0195ebb0ae72b3cc75ee9d3fbda7b3dbaccf86f6285de3ff4c430dcb8eac"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-roxctl-rhel8@sha256:7d841920f6131c78f9d9bd79bbc6a751d96e98ee6d2cd9f21737bf08fc987bb2"
         },
         {
             "name": "scanner_db",
@@ -71810,11 +71810,11 @@
         },
         {
             "name": "scanner_v4_db",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-db-rhel8@sha256:f40f4fa4f992fe115de102c8b24a9e67855b8aa0d61212fefeeecda77ec27ede"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-db-rhel8@sha256:766eb57bae6a379e375e932338bb5eb09e7dbd84f1d8a709ced142c16267831f"
         },
         {
             "name": "scanner_v4",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-rhel8@sha256:7b9ced258e918e9d198a254065195d62d64a6ebef1a905d8ce4f594d1afff8c2"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-rhel8@sha256:41b3ef8bca2ceae1361ca01cf9bb2a71486dc9ad4317508b0e8b32f7968a4287"
         }
     ]
 }
