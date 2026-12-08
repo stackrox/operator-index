@@ -37,6 +37,12 @@ spec:
   taskRunTemplate:
     serviceAccountName: build-pipeline-operator-index-ocp-v4-17
 
+  timeouts:
+    tasks: 2h30m
+    # Reserve time for final tasks to run.
+    finally: 10m
+    pipeline: 2h40m
+
   workspaces:
   - name: git-auth
     secret:
