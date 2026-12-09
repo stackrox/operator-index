@@ -26,7 +26,7 @@ spec:
     - use
     - $(params.SOURCE_ARTIFACT)=/var/workdir/source
   - name: validate-pipeline-files
-    image: quay.io/konflux-ci/release-service-utils:latest@sha256:1b0e2beb0c3bd869dfed05ad4fa8d3b2450d952b83a87e840d0ad000a8219a01
+    image: quay.io/konflux-ci/release-service-utils:latest@sha256:28632f03d864af318195b203148cf4265cf944bf0a1e9f2461bdad2d4b31f780
     imagePullPolicy: IfNotPresent
     workingDir: /var/workdir/source
     script: |
