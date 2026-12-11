@@ -19,6 +19,7 @@ See more in [our docs](https://spaces.redhat.com/spaces/StackRox/pages/702155579
       - image: quay.io/rhacs-eng/release-operator-bundle@sha256:c82e8330c257e56eb43cb5fa7b0c842a7f7f0414e32e26a792ef36817cb5ca02
         version: 4.7.9
    ```
+   * FEEDBACK: the version must exist, so use `x.y.z-rc.N` here
    * Note that the image must be referenced by digest, not by tag.
    * Keep entries sorted by version.
    * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.  
@@ -41,6 +42,14 @@ Run
 make clean && make valid-catalogs
 ```
 Note: this will take a while.
+* FEEDBACK: ...and then will probably fail due to quay auth needed. If you have auth in env vars, do sth like:
+```
+$ printf '%s' "$QUAY_PASSWORD" | podman login --authfile ~/quay-rhacs-eng-auth.json --username "$QUAY_USERNAME" --password-stdin quay.io
+Login Succeeded!
+
+$ make clean
+$ REGISTRY_AUTH_FILE="~/quay-rhacs-eng-auth.json" make valid-catalogs
+```
 
 If a new bundle was added then you should see that `catalog-template.yaml`, `catalog-bundle-object/rhacs-operator/catalog.json` and `catalog-csv-metadata/rhacs-operator/catalog.json` files are changed.
 
@@ -65,19 +74,20 @@ See [konflux docs](https://github.com/konflux-ci/build-definitions/blob/c93ea73d
 ### Release process
 
 1. Make sure you [logged in](https://spaces.redhat.com/pages/viewpage.action?pageId=407312060#HowtoeverythingKonfluxforRHACS-GettingocCLItoworkwithKonflux) to the Konflux cluster.
-2. Make sure you have installed [KubeArchive plugin](https://kubearchive.github.io/kubearchive/main/cli/installation.html) and ensure it is configured correctly by running `kubectl ka -n rh-acs-tenant get snapshots`.
-3. Make sure you checked out the latest master branch: `git checkout master && git pull`
-4. Generate Release and Snapshot CRs by running `./scripts/generate-releases.sh <stage|prod>`. Use `stage` for test release and `prod` for production one.
-5. (Skip for `stage` release.) Create a PR which adds the file created by the script, get the PR reviewed and merged.
-6. (Skip for `stage` release.) Go to the [#acs-operator-index-release](https://redhat.enterprise.slack.com/archives/C096WU0GZUG) channel, and:
+FEEDBACK: Dead link.
+3. Make sure you have installed [KubeArchive plugin](https://kubearchive.github.io/kubearchive/main/cli/installation.html) and ensure it is configured correctly by running `kubectl ka -n rh-acs-tenant get snapshots`.
+4. Make sure you checked out the latest master branch: `git checkout master && git pull`
+5. Generate Release and Snapshot CRs by running `./scripts/generate-releases.sh <stage|prod>`. Use `stage` for test release and `prod` for production one.
+6. (Skip for `stage` release.) Create a PR which adds the file created by the script, get the PR reviewed and merged.
+7. (Skip for `stage` release.) Go to the [#acs-operator-index-release](https://redhat.enterprise.slack.com/archives/C096WU0GZUG) channel, and:
    1. make sure the previous operator index release is complete (has a green check mark emoticon)
    2. if not, coordinate with the person conducting that release
    3. once that release is complete, start a new thread for your release
-7. Apply generated CRs to the cluster: `oc create -f release-history/<YYYYMMDD>-<stage|prod>-<SHA>.yaml`
-8. Monitor release [using monitor release script](#monitoring-release). Each supported OCP version has its own `Release`. Successfully finished `Release` has `Succeeded` status.
-9. Follow [the restarting release step below](#restarting-konflux-release) if any of the `Release`s fails for any OCP version.
-10. (Skip for `stage` release.) Once done, go back to the Slack thread you started earlier, add a message that your release is done and add a green check mark emoticon on the initial message of the thread.
-11. Once releases for all OCP versions successfully finish, then the operator catalog release is done. If you perform it as part of a bigger release procedure, you should go back to that procedure and continue with further steps.
+8. Apply generated CRs to the cluster: `oc create -f release-history/<YYYYMMDD>-<stage|prod>-<SHA>.yaml`
+9. Monitor release [using monitor release script](#monitoring-release). Each supported OCP version has its own `Release`. Successfully finished `Release` has `Succeeded` status.
+10. Follow [the restarting release step below](#restarting-konflux-release) if any of the `Release`s fails for any OCP version.
+11. (Skip for `stage` release.) Once done, go back to the Slack thread you started earlier, add a message that your release is done and add a green check mark emoticon on the initial message of the thread.
+12. Once releases for all OCP versions successfully finish, then the operator catalog release is done. If you perform it as part of a bigger release procedure, you should go back to that procedure and continue with further steps.
 
 
 ### Monitoring Release
