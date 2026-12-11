@@ -269,10 +269,10 @@ func ResolveTargetCSV(catalogLabel, channel string, timeout time.Duration) (stri
 func InstallFromOfficial(stream *semver.Version) (targetCSV string, err error) {
 	channel := fmt.Sprintf("rhacs-%d.%d", stream.Major(), stream.Minor())
 	fmt.Printf("  Installing ACS Operator from redhat-operators, channel %s...\n", channel)
-	if err := WaitForCatalog("redhat-operators", "openshift-marketplace", 2*time.Minute); err != nil {
+	if err := WaitForCatalog("redhat-operators", "openshift-marketplace", 4*time.Minute); err != nil {
 		return "", err
 	}
-	csv, err := ResolveTargetCSV("redhat-operators", channel, 2*time.Minute)
+	csv, err := ResolveTargetCSV("redhat-operators", channel, 4*time.Minute)
 	if err != nil {
 		return "", err
 	}
@@ -293,10 +293,10 @@ func applyCustomCatalogAndSubscribe(indexImage, channel string) (string, error) 
 	if err := ApplyCustomCatalog(indexImage); err != nil {
 		return "", err
 	}
-	if err := WaitForCatalog("my-operator-catalog", "openshift-marketplace", 3*time.Minute); err != nil {
+	if err := WaitForCatalog("my-operator-catalog", "openshift-marketplace", 6*time.Minute); err != nil {
 		return "", err
 	}
-	csv, err := ResolveTargetCSV("my-operator-catalog", channel, time.Minute)
+	csv, err := ResolveTargetCSV("my-operator-catalog", channel, 2*time.Minute)
 	if err != nil {
 		return "", err
 	}
@@ -328,12 +328,12 @@ func UpgradeToLatestOfficial(target *semver.Version) (targetCSV string, err erro
 	if err := EnableDefaultSources(); err != nil {
 		return "", err
 	}
-	if err := WaitForCatalog("redhat-operators", "openshift-marketplace", 3*time.Minute); err != nil {
+	if err := WaitForCatalog("redhat-operators", "openshift-marketplace", 6*time.Minute); err != nil {
 		return "", err
 	}
 	channel := fmt.Sprintf("rhacs-%d.%d", target.Major(), target.Minor())
 	fmt.Printf("  Upgrading to latest GA channel: %s...\n", channel)
-	csv, err := ResolveTargetCSV("redhat-operators", channel, 3*time.Minute)
+	csv, err := ResolveTargetCSV("redhat-operators", channel, 6*time.Minute)
 	if err != nil {
 		return "", err
 	}

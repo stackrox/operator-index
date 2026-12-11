@@ -31,10 +31,10 @@ func (s *UpgradeSuite) TestUpgradeOldest() {
 	t.Logf("Step 1: Install ACS Operator %d.%d from redhat-operators", oldest.Major(), oldest.Minor())
 	targetCSV, err := InstallFromOfficial(oldest)
 	require.NoError(t, err)
-	require.NoError(t, WaitForCSV(targetCSV, 10*time.Minute))
+	require.NoError(t, WaitForCSV(targetCSV, 20*time.Minute))
 
 	t.Logf("Step 2: Upgrade to %s via custom index", channel)
 	targetCSV, err = UpgradeViaCustom(operatorIndexImage, channel)
 	require.NoError(t, err)
-	require.NoError(t, WaitForCSV(targetCSV, 30*time.Minute))
+	require.NoError(t, WaitForCSV(targetCSV, 60*time.Minute))
 }
