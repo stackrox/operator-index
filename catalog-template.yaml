@@ -2932,9 +2932,9 @@ entries:
   - name: rhacs-operator.v4.11.8
     replaces: rhacs-operator.v4.11.7
     skipRange: ">= 4.10.0 < 4.11.8"
-  - name: rhacs-operator.v4.11.9-rc.2
+  - name: rhacs-operator.v4.11.9
     replaces: rhacs-operator.v4.11.8
-    skipRange: ">= 4.10.0 < 4.11.9-rc.2"
+    skipRange: ">= 4.10.0 < 4.11.9"
 - schema: olm.channel
   name: rhacs-5.0
   package: rhacs-operator
@@ -3280,11 +3280,11 @@ entries:
   - name: rhacs-operator.v4.11.8
     replaces: rhacs-operator.v4.11.7
     skipRange: ">= 4.10.0 < 4.11.8"
-  - name: rhacs-operator.v4.11.9-rc.2
+  - name: rhacs-operator.v4.11.9
     replaces: rhacs-operator.v4.11.8
-    skipRange: ">= 4.10.0 < 4.11.9-rc.2"
+    skipRange: ">= 4.10.0 < 4.11.9"
   - name: rhacs-operator.v5.0.0
-    replaces: rhacs-operator.v4.11.9-rc.2
+    replaces: rhacs-operator.v4.11.9
     skipRange: ">= 4.11.0 < 5.0.0"
   - name: rhacs-operator.v5.0.1
     replaces: rhacs-operator.v5.0.0
@@ -3637,11 +3637,11 @@ entries:
   - name: rhacs-operator.v4.11.8
     replaces: rhacs-operator.v4.11.7
     skipRange: ">= 4.10.0 < 4.11.8"
-  - name: rhacs-operator.v4.11.9-rc.2
+  - name: rhacs-operator.v4.11.9
     replaces: rhacs-operator.v4.11.8
-    skipRange: ">= 4.10.0 < 4.11.9-rc.2"
+    skipRange: ">= 4.10.0 < 4.11.9"
   - name: rhacs-operator.v5.0.0
-    replaces: rhacs-operator.v4.11.9-rc.2
+    replaces: rhacs-operator.v4.11.9
     skipRange: ">= 4.11.0 < 5.0.0"
   - name: rhacs-operator.v5.0.1
     replaces: rhacs-operator.v5.0.0
@@ -4621,7 +4621,7 @@ entries:
 - schema: olm.bundle
   image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:ad645b83f419570815b5bb863374faea4291ad97b9bd2efdc1ac953a2ecb8eb1
 - schema: olm.bundle
-  image: quay.io/rhacs-eng/release-operator-bundle@sha256:f79f02cb5a7d56224ae51a5dbbd1433662f84bf8d0e882172f0f5df8e436dde9
+  image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:2179a523ac566d8a29112e87085fbd6182c42371f2d35b08c01a7ea57ca1973d
 - schema: olm.bundle
   image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b04647f803f04f7921a0ab2508bce7695fc3f7e57d9b190eed65eda2ab7ba537
 - schema: olm.bundle
