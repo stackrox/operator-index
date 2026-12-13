@@ -5488,9 +5488,9 @@
             "skipRange": ">= 4.11.0 < 5.0.1"
         },
         {
-            "name": "rhacs-operator.v5.0.2-rc.2",
+            "name": "rhacs-operator.v5.0.2",
             "replaces": "rhacs-operator.v5.0.1",
-            "skipRange": ">= 4.11.0 < 5.0.2-rc.2"
+            "skipRange": ">= 4.11.0 < 5.0.2"
         }
     ]
 }
@@ -6079,9 +6079,9 @@
             "skipRange": ">= 4.11.0 < 5.0.1"
         },
         {
-            "name": "rhacs-operator.v5.0.2-rc.2",
+            "name": "rhacs-operator.v5.0.2",
             "replaces": "rhacs-operator.v5.0.1",
-            "skipRange": ">= 4.11.0 < 5.0.2-rc.2"
+            "skipRange": ">= 4.11.0 < 5.0.2"
         }
     ]
 }
@@ -242057,9 +242057,9 @@
 }
 {
     "schema": "olm.bundle",
-    "name": "rhacs-operator.v5.0.2-rc.2",
+    "name": "rhacs-operator.v5.0.2",
     "package": "rhacs-operator",
-    "image": "quay.io/rhacs-eng/release-operator-bundle@sha256:ae6e801d5b0327a28ca1c152bc2448703f354b7ad6cd7e6d16ab722fa01de1fd",
+    "image": "registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b5d6c456f2243a50ed7a1036d2ae85472776170ef34db70e656658c5eaa32d67",
     "properties": [
         {
             "type": "olm.gvk",
@@ -242089,7 +242089,7 @@
             "type": "olm.package",
             "value": {
                 "packageName": "rhacs-operator",
-                "version": "5.0.2-rc.2"
+                "version": "5.0.2"
             }
         },
         {
@@ -242100,8 +242100,8 @@
                     "capabilities": "Seamless Upgrades",
                     "categories": "Security",
                     "console.openshift.io/plugins": "[\"advanced-cluster-security\"]",
-                    "containerImage": "registry.redhat.io/advanced-cluster-security/rhacs-rhel9-operator@sha256:c720731d79d1802369a84162694305e3147d980b98b9803ebd926d73ff1b2efb",
-                    "createdAt": "2026-12-13T10:30:50Z",
+                    "containerImage": "registry.redhat.io/advanced-cluster-security/rhacs-rhel9-operator@sha256:c81d23fd19e421419a484927739f3bd3a2c2e82e7bf9e93e4239c69334a78289",
+                    "createdAt": "2026-12-13T19:09:02Z",
                     "description": "Red Hat Advanced Cluster Security (RHACS) operator provisions the services necessary to secure each of your OpenShift and Kubernetes clusters.",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
@@ -242113,7 +242113,7 @@
                     "features.operators.openshift.io/token-auth-aws": "false",
                     "features.operators.openshift.io/token-auth-azure": "false",
                     "features.operators.openshift.io/token-auth-gcp": "false",
-                    "olm.skipRange": ">= 4.11.0 < 5.0.2-rc.2",
+                    "olm.skipRange": ">= 4.11.0 < 5.0.2",
                     "operatorframework.io/suggested-namespace": "rhacs-operator",
                     "operators.openshift.io/infrastructure-features": "[\"disconnected\", \"proxy-aware\"]",
                     "operators.openshift.io/valid-subscription": "[\"OpenShift Platform Plus\", \"Red Hat Advanced Cluster Security\"]",
@@ -244134,12 +244134,8 @@
     ],
     "relatedImages": [
         {
-            "name": "",
-            "image": "quay.io/rhacs-eng/release-operator-bundle@sha256:ae6e801d5b0327a28ca1c152bc2448703f354b7ad6cd7e6d16ab722fa01de1fd"
-        },
-        {
             "name": "central_db",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-central-db-rhel9@sha256:2b25ff6d312f8d79247d1ca48542418e747c89d58ef3f3aa75783e2c3d8d591b"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-central-db-rhel9@sha256:e05d073167da6105a82c60659db0b047ebf8e4726ff60741023cefd6d5d259f0"
         },
         {
             "name": "collector",
@@ -244151,23 +244147,27 @@
         },
         {
             "name": "main",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-main-rhel9@sha256:6e0836bb095aab6d0eb1d48933be09958cadef4df1dfc35e20cb11f3f4c8d155"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-main-rhel9@sha256:17caec940ed899121f3a45e60cd65ff1ee6d047db453b871604575f7c21dfba8"
+        },
+        {
+            "name": "",
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b5d6c456f2243a50ed7a1036d2ae85472776170ef34db70e656658c5eaa32d67"
         },
         {
             "name": "manager",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-rhel9-operator@sha256:c720731d79d1802369a84162694305e3147d980b98b9803ebd926d73ff1b2efb"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-rhel9-operator@sha256:c81d23fd19e421419a484927739f3bd3a2c2e82e7bf9e93e4239c69334a78289"
         },
         {
             "name": "roxctl",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-roxctl-rhel9@sha256:de4b0349fb6d48474fc83ee95048dd1b8b9792f788aaec3532598dca93dc5153"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-roxctl-rhel9@sha256:a21ca54eb85b3847852d7f7e80fe71e623d45d9e1fb267f992cdb005e8907ed4"
         },
         {
             "name": "scanner_v4_db",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-db-rhel9@sha256:116ec985aa6bcaba6d0b214c4d3119d8f5d155491a15bb1fea6df2242603e56e"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-db-rhel9@sha256:daaefb4c948076cebf6814d12c84b71589e9c9604c56117d328fb34b1d4c3f3d"
         },
         {
             "name": "scanner_v4",
-            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-rhel9@sha256:4c382c3bd254e344c1833648795d5c39ed5a5a720a0eabca7571ef85d5974249"
+            "image": "registry.redhat.io/advanced-cluster-security/rhacs-scanner-v4-rhel9@sha256:deb6e90e5be920f3fc76afffeaf7f3a289be40d8ca1152a2257881e716fb564e"
         }
     ]
 }

@@ -326,5 +326,5 @@ images:
     version: 5.0.0
   - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:e978da995e4fd478bbec3b0a759cdbecc5aade4c4c3210752b0ce03f1d5faa73
     version: 5.0.1
-  - image: quay.io/rhacs-eng/release-operator-bundle@sha256:ae6e801d5b0327a28ca1c152bc2448703f354b7ad6cd7e6d16ab722fa01de1fd
-    version: 5.0.2-rc.2
+  - image: registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle@sha256:b5d6c456f2243a50ed7a1036d2ae85472776170ef34db70e656658c5eaa32d67
+    version: 5.0.2
