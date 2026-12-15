@@ -21,7 +21,7 @@ See more in [our docs](https://spaces.redhat.com/spaces/StackRox/pages/702155579
    ```
    * Note that the image must be referenced by digest, not by tag.
    * Keep entries sorted by version.
-   * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.  
+   * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.
       Ultimately, all released bundle images must come from
       `registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle` repo because this is where customers expect
       to find them. There's a CI check which should make it impossible to push to `master` if there's any bundle from
@@ -74,7 +74,7 @@ See [konflux docs](https://github.com/konflux-ci/build-definitions/blob/c93ea73d
    2. if not, coordinate with the person conducting that release
    3. once that release is complete, start a new thread for your release
 7. Apply generated CRs to the cluster: `oc create -f release-history/<YYYYMMDD>-<stage|prod>-<SHA>.yaml`
-8. Monitor release [using monitor release script](#monitoring-release). Each supported OCP version has its own `Release`. Successfully finished `Release` has `Succeeded` status.
+8. Monitor the release [as described below](#monitoring-release). Each supported OCP version has its own `Release`. Successfully finished `Release` has `succeeded` status.
 9. Follow [the restarting release step below](#restarting-konflux-release) if any of the `Release`s fails for any OCP version.
 10. (Skip for `stage` release.) Once done, go back to the Slack thread you started earlier, add a message that your release is done and add a green check mark emoticon on the initial message of the thread.
 11. Once releases for all OCP versions successfully finish, then the operator catalog release is done. If you perform it as part of a bigger release procedure, you should go back to that procedure and continue with further steps.
