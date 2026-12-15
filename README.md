@@ -82,8 +82,12 @@ See [konflux docs](https://github.com/konflux-ci/build-definitions/blob/c93ea73d
 
 ### Monitoring Release
 
-Run `./scripts/monitor-release.sh [COMMIT]` to see the current status for the releases associated with the provided `COMMIT`.
-*Note:* The script uses current branch commit if no `COMMIT` argument provided.
+Use `relacs konflux list-releases --repo operator-index --commit [COMMIT]` to see the current status for the releases associated with the provided `COMMIT`.
+You can use flags to filter the output:
+*  by release target: `--stage` or `--prod`
+*  by current state (comma-separated list of states): `--state=<succeeded, failed, progressing>`
+
+**Note**: You can also run this command in a loop with `watch`.
 
 ### Restarting Konflux Release
 
