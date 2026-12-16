@@ -21,7 +21,7 @@ See more in [our docs](https://spaces.redhat.com/spaces/StackRox/pages/702155579
    ```
    * Note that the image must be referenced by digest, not by tag.
    * Keep entries sorted by version.
-   * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.
+   * You may add bundle images from `quay.io`, `brew.registry.redhat.io` and so on (provided they exist and are pullable) during development and/or when preparing to release.\
       Ultimately, all released bundle images must come from
       `registry.redhat.io/advanced-cluster-security/rhacs-operator-bundle` repo because this is where customers expect
       to find them. There's a CI check which should make it impossible to push to `master` if there's any bundle from
@@ -82,12 +82,18 @@ See [konflux docs](https://github.com/konflux-ci/build-definitions/blob/c93ea73d
 
 ### Monitoring Release
 
-Use `relacs konflux list-releases --repo operator-index --commit [COMMIT]` to see the current status for the releases associated with the provided `COMMIT`.
+Use `relacs konflux list-releases --repo operator-index --commit <COMMIT>` to see the current status for the releases associated with the provided `COMMIT`.
 You can use flags to filter the output:
 *  by release target: `--stage` or `--prod`
 *  by current state (comma-separated list of states): `--state=<succeeded, failed, progressing>`
 
 **Note**: You can also run this command in a loop with `watch`.
+
+For example, to poll the status of releases for the current commit:
+
+```bash
+watch -n 10 relacs konflux list-releases --repo operator-index --commit "$(git rev-parse HEAD)"
+```
 
 ### Restarting Konflux Release
 
